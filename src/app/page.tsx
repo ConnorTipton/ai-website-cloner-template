@@ -1,9 +1,29 @@
+import { SiteHeader } from "@/components/SiteHeader";
+import { HeroSoldes } from "@/components/HeroSoldes";
+import { HeroVideo } from "@/components/HeroVideo";
+import { CategorySlider } from "@/components/CategorySlider";
+import { BrandStatement } from "@/components/BrandStatement";
+import { DiptychEditorial } from "@/components/DiptychEditorial";
+import { IconicsShowcase } from "@/components/IconicsShowcase";
+import { ServiceColumns } from "@/components/ServiceColumns";
+import { CommunityGallery } from "@/components/CommunityGallery";
+import { SiteFooter } from "@/components/SiteFooter";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <SiteHeader />
+      <main className="flex-1">
+        <HeroSoldes />
+        <HeroVideo />
+        <CategorySlider />
+        <BrandStatement />
+        <DiptychEditorial />
+        <IconicsShowcase />
+        <ServiceColumns />
+        <CommunityGallery />
+      </main>
+      <SiteFooter />
+    </>
   );
 }
