@@ -7,9 +7,16 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --font-heading: var(--font-sans);
+  --color-nv-chartreuse: var(--nv-chartreuse);
+  --color-nv-panel: var(--nv-panel);
+  --color-nv-cream: var(--nv-cream);
+  --color-nv-line: var(--nv-line);
+  --font-sans: var(--font-dm-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-display: var(--font-atacama), "Times New Roman", Times, serif;
+  --font-display-contrast: var(--font-atacama-contrast), var(--font-atacama), "Times New Roman", Times, serif;
+  --font-serif: "Times New Roman", Times, serif;
+  --font-heading: var(--font-display);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -50,13 +57,18 @@
 
 :root {
   --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --foreground: oklch(0 0 0);
+  /* NV Gallery brand tokens */
+  --nv-chartreuse: rgb(225, 224, 159);
+  --nv-panel: rgb(247, 247, 247);
+  --nv-cream: rgb(247, 245, 241);
+  --nv-line: rgba(0, 0, 0, 0.1);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
+  --primary: oklch(0 0 0);
+  --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
@@ -123,8 +135,39 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
   }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  /* Display serif (Atacama ExtraCondensed) — used for the brand statement and large headings */
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  /* High-contrast condensed serif — used for the big section titles (Le jardin, Les iconiques) */
+  .font-display-contrast {
+    font-family: var(--font-display-contrast);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .font-serif-classic {
+    font-family: var(--font-serif);
+  }
+  /* Hide scrollbar for horizontal carousels */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
