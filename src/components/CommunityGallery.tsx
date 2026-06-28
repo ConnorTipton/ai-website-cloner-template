@@ -4,7 +4,6 @@ import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeftIcon, ArrowRightIcon } from "@/components/icons";
-import { cn } from "@/lib/utils";
 import type { CommunityPost } from "@/types";
 
 const posts: CommunityPost[] = [
@@ -35,16 +34,6 @@ const posts: CommunityPost[] = [
   },
 ];
 
-// Per-card aspect ratios to mimic the mixed portrait/landscape strip while
-// keeping every photo on the same baseline height.
-const aspects = [
-  "aspect-[5/4]",
-  "aspect-[3/4]",
-  "aspect-[5/4]",
-  "aspect-[3/4]",
-  "aspect-[2/3]",
-];
-
 function instagramUrl(handle: string): string {
   return `https://instagram.com/${handle.replace(/^@/, "")}`;
 }
@@ -56,19 +45,19 @@ export function CommunityGallery() {
     const el = scrollerRef.current;
     if (!el) return;
     const firstCard = el.firstElementChild;
-    const amount = firstCard ? firstCard.clientWidth + 12 : el.clientWidth * 0.6;
+    const amount = firstCard ? firstCard.clientWidth + 24 : el.clientWidth * 0.6;
     el.scrollBy({ left: direction * amount, behavior: "smooth" });
   };
 
   return (
-    <section className="bg-background py-10">
+    <section className="bg-nv-cream pt-28 pb-12 lg:pt-[76px] lg:pb-16">
       {/* Header row */}
-      <div className="flex items-start justify-between gap-6 px-7">
-        <div className="max-w-[440px]">
-          <p className="text-xs font-bold uppercase tracking-[0.1em] text-black">
+      <div className="flex items-start justify-between gap-6 px-4 lg:px-16">
+        <div className="max-w-[480px]">
+          <p className="text-[15px] font-bold uppercase leading-[18px] tracking-[0.45px] text-black">
             NV Community
           </p>
-          <p className="mt-2 text-[13px] leading-relaxed text-black/70">
+          <p className="mt-1 text-[15px] leading-[22px] text-[#75726f]">
             Nos meubles chez vous ! Inspirez-vous et partagez vos photos sur les
             réseaux avec le #nvgallery et en taguant @nv.gallery
           </p>
@@ -94,25 +83,22 @@ export function CommunityGallery() {
         </div>
       </div>
 
-      {/* Photo strip */}
+      {/* Photo strip — uniform portrait tiles (~238x359 desktop / ~187x282 mobile) */}
       <ul
         ref={scrollerRef}
-        className="no-scrollbar mt-6 flex gap-3 overflow-x-auto scroll-smooth px-7"
+        className="no-scrollbar mt-20 flex gap-6 overflow-x-auto scroll-smooth px-4 lg:px-16"
       >
         {posts.map((post, i) => (
           <li key={i} className="shrink-0">
             <Link
               href={post.href}
-              className={cn(
-                "relative block h-[240px] overflow-hidden sm:h-[300px]",
-                aspects[i],
-              )}
+              className="relative block aspect-[317/478] h-[282px] overflow-hidden sm:h-[359px]"
             >
               <Image
                 src={post.image}
                 alt=""
                 fill
-                sizes="(max-width: 640px) 60vw, 320px"
+                sizes="(max-width: 640px) 187px, 238px"
                 className="object-cover"
               />
             </Link>

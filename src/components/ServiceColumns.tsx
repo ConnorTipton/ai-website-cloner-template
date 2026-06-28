@@ -28,20 +28,21 @@ const items: ThreeUpItem[] = [
 
 export function ServiceColumns() {
   return (
-    <section className="bg-background px-5 py-12 md:px-16">
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6">
+    <section className="mt-14 bg-background md:mt-[72px] md:px-16">
+      {/* Mobile: horizontal one-card scroll-snap carousel; desktop: 3-up grid */}
+      <div className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0">
         {items.map((item) => (
           <Link
             key={item.title}
             href={item.href ?? "#"}
-            className="group block"
+            className="group block w-[85vw] shrink-0 snap-start md:w-auto"
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden">
+            <div className="relative aspect-[9/10] w-full overflow-hidden">
               <Image
                 src={item.image}
                 alt={item.title}
                 fill
-                sizes="(min-width: 768px) 33vw, 100vw"
+                sizes="(min-width: 768px) 33vw, 85vw"
                 className={cn(
                   "object-cover transition-transform duration-500 ease-out",
                   "group-hover:scale-105",
