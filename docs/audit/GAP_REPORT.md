@@ -194,3 +194,39 @@ Right pieces present; diverges in color, reassurance design, layout, missing ele
 5. Commit atomically per section; `npx tsc --noEmit` after each; full `npm run check` at the end; re-capture & re-diff changed sections (Phase 5).
 
 **Open decisions for you at the checkpoint** are in the questions that follow.
+
+---
+
+## ✅ Phase 5 — Verification results (after fixes)
+
+**Status: APPROVED scope fully implemented.** All 10 sections fixed across 6 atomic commits + 1 foundation commit. `npm run check` (lint + typecheck + build) **passes green**.
+
+### Section-height re-diff (original vs rebuilt clone)
+
+| section | desktop orig→clone | mobile orig→clone | result |
+|---|---|---|---|
+| header-nav | 56 → 56 | 63 → 62 | ✅ |
+| hero-soldes | 776 → 774 | 617 → **617** (was 506) | ✅ fixed |
+| hero-video | 776 → 774 | 617 → **617** (was 726) | ✅ fixed |
+| category-slider | 305 → **305** (was 342) | 305 → 308 | ✅ fixed |
+| brand-statement | 274 → **274** (was 320) | 318 → **318** (was 380) | ✅ fixed |
+| diptych | 805 → 805 | 1092 → **1092** (was 1182) | ✅ fixed |
+| iconics | 805 → 805 | 1047 → 1092 | ◑ +45px residual |
+| service-columns | 589 → 592 (was 535) | 494 → **512** (was 1278) | ✅ fixed (mobile carousel) |
+| community | 653 → 687 | 618 → 652 | ◑ +34px residual (caption area) |
+
+### Visual + interaction spot-checks (all PASS)
+- Mobile hero now shows the portrait SOLDES/-60% composition; header logo flush-left + menu rightmost.
+- Category toggle: grey track + white raised active pill with leading icons; Produits↔Pièces switches card sets (`aria-pressed` flips).
+- Iconics: centered ~422px grey card with white gutters; "01/10" counter removed; restyled arrows advance products (Blake→Temba).
+- ServiceColumns: mobile is a one-card horizontal scroll-snap carousel (was a 1278px vertical stack).
+- Footer: cream bg, vertical reassurance items with visible icons + display-font titles, gray payment-brand logos, "2026 © NV Gallery", globe language switcher; **mobile accordions expand (none→flex)**; previously-empty reassurance + social icons now render.
+- Header scroll: settled state = solid white bg + black text, announcement hidden ✅.
+
+### Residual / intentionally-not-changed
+- **Community section ~34px tall / iconics mobile ~45px**: small spacing residuals (clone shows photo captions the original's Flowbox skeleton didn't). Cosmetic.
+- **Community card images** remain low-res/upscaled and `community-1.webp` is reused in card 5 — no higher-res UGC assets are available (original loads them from the live Flowbox widget). Low severity.
+- **Community prev/next arrows kept** (functional carousel nav; the live Flowbox loaded-state nav couldn't be confirmed — only its skeleton was measurable).
+- **Footer certification badge** (bottom payments row) not added — asset unavailable.
+- **Live-drift** (service copy, taggant/taguant, footer fine print, reassurance subtitles): left as-is per approval, flagged only.
+- **Payment-brand marks** are clean hand-authored gray SVGs (not the exact brand artwork — live SVGs weren't extractable from the lazy footer).
