@@ -1,9 +1,10 @@
-import Link from "next/link";
+import { DiscoverButton } from "@/components/DiscoverButton";
 
 export function HeroVideo() {
   return (
     <section className="relative w-full overflow-hidden">
-      <div className="relative h-[min(86vh,775px)] w-full">
+      {/* Mobile: portrait box (~392/620) to match the original; desktop: full-height */}
+      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[min(86vh,775px)]">
         <video
           autoPlay
           loop
@@ -20,12 +21,10 @@ export function HeroVideo() {
           <source src="/videos/hero-mobile.mp4" type="video/mp4" />
         </video>
 
-        <Link
+        <DiscoverButton
           href="/collections/new"
-          className="absolute bottom-[9%] left-1/2 -translate-x-1/2 text-[14px] leading-none text-white underline underline-offset-4 transition-opacity hover:opacity-80"
-        >
-          Découvrir
-        </Link>
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 md:bottom-14"
+        />
       </div>
     </section>
   );

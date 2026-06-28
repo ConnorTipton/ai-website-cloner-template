@@ -1,37 +1,35 @@
 import Image from "next/image";
-import Link from "next/link";
 
-import { cn } from "@/lib/utils";
+import { DiscoverButton } from "@/components/DiscoverButton";
 
 export function HeroSoldes() {
   return (
     <section className="relative w-full">
-      <div
-        className={cn(
-          "relative w-full",
-          "h-[min(86vh,56.25vw)] min-h-[60vh] md:min-h-0",
-        )}
-      >
+      {/* Mobile: portrait composition box (~392/620); desktop: landscape hero */}
+      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[min(86vh,56.25vw)]">
+        {/* Mobile portrait image (carries the SOLDES headline + -60%) */}
+        <Image
+          src="/images/FR_-_Slider_Mobile_Soldes_V2.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center md:hidden"
+        />
+        {/* Desktop landscape image */}
         <Image
           src="/images/FR_-_Slider_Soldes_V2.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center"
+          className="hidden object-cover object-center md:block"
         />
 
-        <Link
+        <DiscoverButton
           href="/collections/soldes"
-          className={cn(
-            "absolute bottom-[8%] left-1/2 -translate-x-1/2",
-            "text-sm font-normal tracking-wide text-white",
-            "underline decoration-1 underline-offset-4",
-            "transition-opacity hover:opacity-80",
-          )}
-        >
-          Découvrir
-        </Link>
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 md:bottom-14"
+        />
       </div>
     </section>
   );

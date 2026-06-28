@@ -51,24 +51,27 @@ export function SiteHeader() {
           scrolled && "hidden",
         )}
       >
-        <p className="text-[11px] font-medium lg:text-[12px]">
+        <Link
+          href="/collections/soldes"
+          className="text-[11px] font-medium transition-opacity hover:opacity-70 lg:text-[12px]"
+        >
           SOLDES - Jusqu&apos;à -60% - Jusqu&apos;au 21/07
-        </p>
+        </Link>
       </div>
 
       {/* Nav row */}
-      <div className="relative flex h-14 items-center justify-between px-4 lg:px-7">
-        {/* Left zone */}
-        <div className="flex items-center gap-7">
+      <div className="relative flex h-[62px] items-center justify-between px-4 lg:h-14 lg:px-16">
+        {/* Left zone — desktop only (original has no mobile hamburger here) */}
+        <div className="hidden items-center gap-7 lg:flex">
           <button
             type="button"
             aria-label="Menu"
             className="flex items-center gap-2 transition hover:opacity-60"
           >
             <MenuIcon className="h-5 w-5" />
-            <span className="hidden text-[15px] font-medium lg:inline">Shop</span>
+            <span className="text-[15px] font-medium">Shop</span>
           </button>
-          <nav className="hidden items-center gap-7 lg:flex">
+          <nav className="flex items-center gap-7">
             {LEFT_LINKS.map((link) => (
               <Link
                 key={link.label}
@@ -81,13 +84,13 @@ export function SiteHeader() {
           </nav>
         </div>
 
-        {/* Center logo */}
+        {/* Center logo — flush-left on mobile, centered on desktop */}
         <Link
           href="/"
           aria-label="NV Gallery — Accueil"
-          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 transition hover:opacity-80"
+          className="transition hover:opacity-80 lg:absolute lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2"
         >
-          <LogoWordmark className="h-[22px] w-auto" />
+          <LogoWordmark className="h-[14px] w-auto lg:h-[18px]" />
         </Link>
 
         {/* Right zone */}
@@ -131,6 +134,14 @@ export function SiteHeader() {
               className="transition hover:opacity-60"
             >
               <CartIcon className="h-5 w-5" />
+            </button>
+            {/* Mobile menu toggle — rightmost icon (original layout) */}
+            <button
+              type="button"
+              aria-label="Menu"
+              className="transition hover:opacity-60 lg:hidden"
+            >
+              <MenuIcon className="h-5 w-5" />
             </button>
           </div>
         </div>
