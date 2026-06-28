@@ -61,7 +61,7 @@
   /* NV Gallery brand tokens */
   --nv-chartreuse: rgb(225, 224, 159);
   --nv-panel: rgb(247, 247, 247);
-  --nv-cream: rgb(247, 245, 241);
+  --nv-cream: rgb(245, 239, 235);
   --nv-line: rgba(0, 0, 0, 0.1);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
