@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { CouchIcon, RoomsIcon } from "@/components/icons";
 import type { CategoryCard } from "@/types";
 
 const PRODUITS: CategoryCard[] = [
@@ -32,9 +33,9 @@ const PIECES: CategoryCard[] = [
 
 type TabId = "produits" | "pieces";
 
-const TABS: { id: TabId; label: string }[] = [
-  { id: "produits", label: "Produits" },
-  { id: "pieces", label: "Pièces" },
+const TABS: { id: TabId; label: string; Icon: React.FC<React.SVGProps<SVGSVGElement>> }[] = [
+  { id: "produits", label: "Produits", Icon: CouchIcon },
+  { id: "pieces", label: "Pièces", Icon: RoomsIcon },
 ];
 
 export function CategorySlider() {
@@ -42,46 +43,51 @@ export function CategorySlider() {
   const cards = active === "produits" ? PRODUITS : PIECES;
 
   return (
-    <section className="bg-background py-7">
-      {/* Toggle pills */}
+    <section className="mt-14 bg-background md:mt-[72px]">
+      {/* Toggle pills — grey track, white raised active pill with leading icon */}
       <div className="flex justify-center px-7">
-        <div className="inline-flex items-center gap-1 rounded-full border border-black/10 p-1">
-          {TABS.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setActive(tab.id)}
-              aria-pressed={active === tab.id}
-              className={cn(
-                "rounded-full px-3.5 py-1.5 text-[13px] leading-none transition-colors",
-                active === tab.id
-                  ? "bg-black/[0.05] text-black"
-                  : "text-black/50 hover:text-black/70",
-              )}
-            >
-              {tab.label}
-            </button>
-          ))}
+        <div className="inline-flex items-center gap-1.5 rounded-md bg-nv-panel p-1.5">
+          {TABS.map((tab) => {
+            const isActive = active === tab.id;
+            const Icon = tab.Icon;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setActive(tab.id)}
+                aria-pressed={isActive}
+                className={cn(
+                  "flex items-center gap-1.5 rounded-md px-3.5 py-1.5 text-[15px] font-medium leading-[22px] transition-colors",
+                  isActive
+                    ? "bg-white text-black shadow-[0_2px_6px_rgba(0,0,0,0.06)]"
+                    : "text-black/55 hover:text-black/80",
+                )}
+              >
+                <Icon className="h-4 w-4" />
+                {tab.label}
+              </button>
+            );
+          })}
         </div>
       </div>
 
-      {/* Card row */}
+      {/* Card row — full-bleed carousel */}
       <div
         key={active}
-        className="no-scrollbar mt-6 flex gap-4 overflow-x-auto px-7 transition-opacity duration-300"
+        className="no-scrollbar mt-8 flex gap-4 overflow-x-auto transition-opacity duration-300"
       >
         {cards.map((card) => (
           <Link
             key={card.label}
             href={card.href}
-            className="group flex w-[38vw] shrink-0 flex-col sm:w-[199px]"
+            className="group flex w-[52vw] shrink-0 flex-col first:ml-7 last:mr-7 sm:w-[199px]"
           >
             <div className="relative aspect-square w-full overflow-hidden rounded-md bg-nv-panel">
               <Image
                 src={card.image}
                 alt={card.label}
                 fill
-                sizes="(min-width: 640px) 199px, 38vw"
+                sizes="(min-width: 640px) 199px, 52vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
               />
             </div>

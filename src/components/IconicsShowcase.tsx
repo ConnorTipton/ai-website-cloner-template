@@ -86,21 +86,21 @@ export function IconicsShowcase() {
   const goNext = () => setIndex((i) => (i + 1) % products.length);
 
   return (
-    <section className="grid grid-cols-1 md:grid-cols-2">
+    <section className="mt-14 grid grid-cols-1 md:mt-[72px] md:grid-cols-2 md:gap-x-6 md:px-16">
       {/* Left: editorial image card */}
       <Link
         href={editorial.href}
-        className="group relative block h-[60vh] overflow-hidden md:h-[805px]"
+        className="group relative block h-[546px] overflow-hidden md:h-[805px]"
       >
         <Image
           src={editorial.image}
           alt={editorial.title}
           fill
-          sizes="(min-width: 768px) 50vw, 100vw"
+          sizes="(min-width: 768px) 644px, 100vw"
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 flex flex-col items-center px-6 pb-20 text-center text-white md:pb-[120px]">
+        <div className="absolute inset-x-0 bottom-0 flex flex-col items-center px-6 pb-[133px] text-center text-white md:pb-[83px]">
           <h2
             className={cn(
               "font-display-contrast font-normal text-white",
@@ -111,90 +111,86 @@ export function IconicsShowcase() {
             {editorial.title}
           </h2>
           {editorial.cta ? (
-            <span className="mt-3 text-[14px] leading-none underline underline-offset-4 transition-opacity duration-200 group-hover:opacity-[0.85]">
+            <span className="mt-3 inline-flex items-center justify-center rounded-full border border-transparent bg-black/20 px-[13px] py-[11px] text-[15px] font-medium leading-[18px] text-white transition group-hover:bg-black/30">
               {editorial.cta}
             </span>
           ) : null}
         </div>
       </Link>
 
-      {/* Right: product carousel panel */}
-      <div className="relative flex h-[70vh] flex-col bg-nv-panel md:h-[805px]">
-        <div className="px-6 pt-6 md:px-10 md:pt-10">
-          <p className="text-[11px] uppercase tracking-[0.18em] text-black/50">
-            Les iconiques
-          </p>
-        </div>
-
-        <div className="relative flex flex-1 items-center justify-center px-6 md:px-10">
-          {/* color swatches */}
-          {active.swatches && active.swatches.length > 0 ? (
-            <div
-              key={`swatches-${index}`}
-              className="absolute left-6 top-1/2 flex -translate-y-1/2 flex-col gap-2 animate-in fade-in duration-300 md:left-10"
-            >
-              {active.swatches.map((hex, i) => (
-                <span
-                  key={`${hex}-${i}`}
-                  className="h-2.5 w-2.5 rounded-full ring-1 ring-black/10"
-                  style={{ backgroundColor: hex }}
-                  aria-hidden="true"
-                />
-              ))}
-            </div>
-          ) : null}
-
-          {/* product image */}
-          <div
-            key={`image-${index}`}
-            className="relative h-[340px] w-[240px] animate-in fade-in duration-300 md:h-[420px] md:w-[280px]"
-          >
-            <Image
-              src={active.image}
-              alt={active.name}
-              fill
-              sizes="(min-width: 768px) 280px, 240px"
-              className="object-contain"
-            />
-          </div>
-        </div>
-
-        {/* bottom: name + description / arrows */}
-        <div className="flex items-end justify-between px-6 pb-6 md:px-10 md:pb-10">
-          <div
-            key={`meta-${index}`}
-            className="max-w-[58%] animate-in fade-in duration-300"
-          >
-            <h3 className="text-[15px] font-semibold leading-tight text-black">
-              {active.name}
-            </h3>
-            <p className="mt-1 text-[13px] leading-snug text-black/60">
-              {active.description}
+      {/* Right: product carousel — centered ~422x527 card on desktop, full panel on mobile */}
+      <div className="flex h-[546px] items-center justify-center md:h-[805px]">
+        <div className="relative flex h-full w-full flex-col bg-nv-panel md:h-[527px] md:max-w-[422px]">
+          <div className="px-6 pt-6">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-black/50">
+              Les iconiques
             </p>
           </div>
 
-          <div className="flex items-center gap-3">
-            <span className="text-[12px] tabular-nums text-black/50">
-              {String(index + 1).padStart(2, "0")} /{" "}
-              {String(products.length).padStart(2, "0")}
-            </span>
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={goPrev}
-                aria-label="Produit précédent"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-black transition-colors hover:border-black/40"
-              >
-                <ArrowLeftIcon className="h-4 w-4" />
-              </button>
-              <button
-                type="button"
-                onClick={goNext}
-                aria-label="Produit suivant"
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-black transition-colors hover:border-black/40"
-              >
-                <ArrowRightIcon className="h-4 w-4" />
-              </button>
+          {/* product image */}
+          <div className="relative flex flex-1 items-center justify-center px-6">
+            <div
+              key={`image-${index}`}
+              className="relative h-[300px] w-[214px] animate-in fade-in duration-300 md:h-[330px] md:w-[236px]"
+            >
+              <Image
+                src={active.image}
+                alt={active.name}
+                fill
+                sizes="(min-width: 768px) 236px, 214px"
+                className="object-contain"
+              />
+            </div>
+          </div>
+
+          {/* bottom: name + description / swatches + arrows */}
+          <div className="flex items-end justify-between px-6 pb-6">
+            <div
+              key={`meta-${index}`}
+              className="max-w-[58%] animate-in fade-in duration-300"
+            >
+              <h3 className="text-[15px] font-semibold leading-tight text-black">
+                {active.name}
+              </h3>
+              <p className="mt-1 text-[13px] leading-snug text-black/60">
+                {active.description}
+              </p>
+            </div>
+
+            <div className="flex flex-col items-end gap-3">
+              {active.swatches && active.swatches.length > 0 ? (
+                <div
+                  key={`swatches-${index}`}
+                  className="flex gap-1.5 animate-in fade-in duration-300"
+                >
+                  {active.swatches.map((hex, i) => (
+                    <span
+                      key={`${hex}-${i}`}
+                      className="h-2.5 w-2.5 rounded-full ring-1 ring-black/10"
+                      style={{ backgroundColor: hex }}
+                      aria-hidden="true"
+                    />
+                  ))}
+                </div>
+              ) : null}
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={goPrev}
+                  aria-label="Produit précédent"
+                  className="flex h-9 w-9 items-center justify-center rounded-lg bg-black/[0.06] text-black transition-colors hover:bg-black/10"
+                >
+                  <ArrowLeftIcon className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={goNext}
+                  aria-label="Produit suivant"
+                  className="flex h-9 w-9 items-center justify-center rounded-lg bg-black/[0.06] text-black transition-colors hover:bg-black/10"
+                >
+                  <ArrowRightIcon className="h-4 w-4" />
+                </button>
+              </div>
             </div>
           </div>
         </div>
