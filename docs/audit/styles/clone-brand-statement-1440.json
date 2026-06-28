@@ -1,0 +1,147 @@
+{
+ "tag": "section",
+ "cls": "bg-background px-6 pt-16 pb-14",
+ "text": null,
+ "rect": {
+  "w": 1440,
+  "h": 320,
+  "x": 0,
+  "y": 1890
+ },
+ "styles": {
+  "fontSize": "14px",
+  "fontWeight": "400",
+  "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+  "lineHeight": "21px",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "textTransform": "none",
+  "color": "lab(0 0 0)",
+  "backgroundColor": "lab(100 0 0)",
+  "background": "lab(100 0 0) none repeat scroll 0% 0% / auto padding-box border-box",
+  "paddingTop": "64px",
+  "paddingRight": "24px",
+  "paddingBottom": "56px",
+  "paddingLeft": "24px",
+  "display": "block",
+  "flexDirection": "row",
+  "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+  "opacity": "1",
+  "transition": "all",
+  "objectFit": "fill",
+  "objectPosition": "50% 50%"
+ },
+ "kidCount": 1,
+ "children": [
+  {
+   "tag": "div",
+   "cls": "mx-auto max-w-[980px] text-center",
+   "text": null,
+   "rect": {
+    "w": 980,
+    "h": 200,
+    "x": 230,
+    "y": 1954
+   },
+   "styles": {
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "lineHeight": "21px",
+    "letterSpacing": "normal",
+    "textAlign": "center",
+    "textTransform": "none",
+    "color": "lab(0 0 0)",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "marginRight": "206px",
+    "marginLeft": "206px",
+    "maxWidth": "980px",
+    "display": "block",
+    "flexDirection": "row",
+    "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+    "opacity": "1",
+    "transition": "all",
+    "objectFit": "fill",
+    "objectPosition": "50% 50%"
+   },
+   "kidCount": 2,
+   "children": [
+    {
+     "tag": "p",
+     "cls": "font-display font-normal text-black text-[28px]",
+     "text": "NV GALLERY crée des pièces uniques, inspirées de la mode et de l'architecture, où lignes, matières et détails s'unissent pour exprimer toute",
+     "rect": {
+      "w": 980,
+      "h": 156,
+      "x": 230,
+      "y": 1954
+     },
+     "styles": {
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "fontFamily": "atacama, \"atacama Fallback\", \"Times New Roman\", Times, serif",
+      "lineHeight": "52px",
+      "letterSpacing": "-0.4px",
+      "textAlign": "center",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "display": "block",
+      "flexDirection": "row",
+      "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%"
+     },
+     "kidCount": 0,
+     "children": []
+    },
+    {
+     "tag": "a",
+     "cls": "mt-6 inline-block text-[13px] font-medium",
+     "text": "Découvrir la Marque",
+     "rect": {
+      "w": 127,
+      "h": 20,
+      "x": 656,
+      "y": 2134
+     },
+     "styles": {
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "lineHeight": "19.5px",
+      "letterSpacing": "0.2px",
+      "textAlign": "center",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "marginTop": "24px",
+      "display": "inline-block",
+      "flexDirection": "row",
+      "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+      "opacity": "1",
+      "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%"
+     },
+     "kidCount": 0,
+     "children": []
+    }
+   ]
+  }
+ ]
+}

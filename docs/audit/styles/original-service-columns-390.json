@@ -1,0 +1,221 @@
+{
+ "tag": "section",
+ "cls": "shopify-section three-up",
+ "text": null,
+ "rect": {
+  "w": 390,
+  "h": 494,
+  "x": 0,
+  "y": 4269
+ },
+ "styles": {
+  "fontSize": "14px",
+  "fontWeight": "400",
+  "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+  "lineHeight": "18px",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "textTransform": "none",
+  "color": "rgb(0, 0, 0)",
+  "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+  "marginTop": "56px",
+  "display": "block",
+  "flexDirection": "row",
+  "borderTop": "0px none rgb(0, 0, 0)",
+  "borderBottom": "0px none rgb(0, 0, 0)",
+  "borderLeft": "0px none rgb(0, 0, 0)",
+  "borderRight": "0px none rgb(0, 0, 0)",
+  "opacity": "1",
+  "transition": "all",
+  "objectFit": "fill",
+  "objectPosition": "50% 50%"
+ },
+ "kidCount": 1,
+ "children": [
+  {
+   "tag": "section",
+   "cls": "three-up grid",
+   "text": null,
+   "rect": {
+    "w": 390,
+    "h": 494,
+    "x": 0,
+    "y": 4269
+   },
+   "styles": {
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "textAlign": "start",
+    "textTransform": "none",
+    "color": "rgb(0, 0, 0)",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "paddingRight": "16px",
+    "paddingLeft": "16px",
+    "marginTop": "56px",
+    "maxWidth": "1940px",
+    "display": "grid",
+    "flexDirection": "row",
+    "gap": "0px 12px",
+    "gridTemplateColumns": "18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px 18.8281px",
+    "gridTemplateRows": "494.297px",
+    "borderTop": "0px none rgb(0, 0, 0)",
+    "borderBottom": "0px none rgb(0, 0, 0)",
+    "borderLeft": "0px none rgb(0, 0, 0)",
+    "borderRight": "0px none rgb(0, 0, 0)",
+    "opacity": "1",
+    "transition": "all",
+    "objectFit": "fill",
+    "objectPosition": "50% 50%"
+   },
+   "kidCount": 1,
+   "children": [
+    {
+     "tag": "div",
+     "cls": "three-up__wrapper ",
+     "text": null,
+     "rect": {
+      "w": 358,
+      "h": 494,
+      "x": 16,
+      "y": 4269
+     },
+     "styles": {
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+      "lineHeight": "18px",
+      "letterSpacing": "normal",
+      "textAlign": "start",
+      "textTransform": "none",
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "display": "block",
+      "flexDirection": "row",
+      "borderTop": "0px none rgb(0, 0, 0)",
+      "borderBottom": "0px none rgb(0, 0, 0)",
+      "borderLeft": "0px none rgb(0, 0, 0)",
+      "borderRight": "0px none rgb(0, 0, 0)",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%"
+     },
+     "kidCount": 1,
+     "children": [
+      {
+       "tag": "div",
+       "cls": "carousel three-up__carousel is-draggable is-initialized",
+       "text": null,
+       "rect": {
+        "w": 358,
+        "h": 494,
+        "x": 16,
+        "y": 4269
+       },
+       "styles": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "borderTop": "0px none rgb(0, 0, 0)",
+        "borderBottom": "0px none rgb(0, 0, 0)",
+        "borderLeft": "0px none rgb(0, 0, 0)",
+        "borderRight": "0px none rgb(0, 0, 0)",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+       },
+       "kidCount": 1,
+       "children": [
+        {
+         "tag": "div",
+         "cls": "carousel__viewport ",
+         "text": null,
+         "rect": {
+          "w": 358,
+          "h": 494,
+          "x": 16,
+          "y": 4269
+         },
+         "styles": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+          "lineHeight": "18px",
+          "letterSpacing": "normal",
+          "textAlign": "start",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+          "display": "block",
+          "flexDirection": "row",
+          "borderTop": "0px none rgb(0, 0, 0)",
+          "borderBottom": "0px none rgb(0, 0, 0)",
+          "borderLeft": "0px none rgb(0, 0, 0)",
+          "borderRight": "0px none rgb(0, 0, 0)",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+         },
+         "kidCount": 1,
+         "children": [
+          {
+           "tag": "ul",
+           "cls": "carousel__container reset-font-size ",
+           "text": null,
+           "rect": {
+            "w": 358,
+            "h": 494,
+            "x": 16,
+            "y": 4269
+           },
+           "styles": {
+            "fontSize": "0px",
+            "fontWeight": "400",
+            "fontFamily": "\"DM Sans\", Helvetica, sans-serif",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textAlign": "start",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+            "display": "flex",
+            "flexDirection": "row",
+            "alignItems": "stretch",
+            "borderTop": "0px none rgb(0, 0, 0)",
+            "borderBottom": "0px none rgb(0, 0, 0)",
+            "borderLeft": "0px none rgb(0, 0, 0)",
+            "borderRight": "0px none rgb(0, 0, 0)",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "transition": "all",
+            "objectFit": "fill",
+            "objectPosition": "50% 50%"
+           },
+           "kidCount": 3,
+           "children": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

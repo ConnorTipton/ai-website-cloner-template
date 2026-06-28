@@ -1,0 +1,156 @@
+{
+ "tag": "section",
+ "cls": "relative w-full",
+ "text": null,
+ "rect": {
+  "w": 1440,
+  "h": 774,
+  "x": 0,
+  "y": 0
+ },
+ "styles": {
+  "fontSize": "14px",
+  "fontWeight": "400",
+  "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+  "lineHeight": "21px",
+  "letterSpacing": "normal",
+  "textAlign": "start",
+  "textTransform": "none",
+  "color": "lab(0 0 0)",
+  "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+  "display": "block",
+  "flexDirection": "row",
+  "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+  "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+  "position": "relative",
+  "opacity": "1",
+  "transition": "all",
+  "objectFit": "fill",
+  "objectPosition": "50% 50%"
+ },
+ "kidCount": 1,
+ "children": [
+  {
+   "tag": "div",
+   "cls": "relative w-full h-[min(86vh,56.25vw)] min-h-[60vh]",
+   "text": null,
+   "rect": {
+    "w": 1440,
+    "h": 774,
+    "x": 0,
+    "y": 0
+   },
+   "styles": {
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "lineHeight": "21px",
+    "letterSpacing": "normal",
+    "textAlign": "start",
+    "textTransform": "none",
+    "color": "lab(0 0 0)",
+    "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+    "display": "block",
+    "flexDirection": "row",
+    "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+    "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+    "position": "relative",
+    "opacity": "1",
+    "transition": "all",
+    "objectFit": "fill",
+    "objectPosition": "50% 50%"
+   },
+   "kidCount": 2,
+   "children": [
+    {
+     "tag": "img",
+     "cls": "object-cover object-center",
+     "text": null,
+     "rect": {
+      "w": 1440,
+      "h": 774,
+      "x": 0,
+      "y": 0
+     },
+     "styles": {
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "textAlign": "start",
+      "textTransform": "none",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "maxWidth": "100%",
+      "display": "block",
+      "flexDirection": "row",
+      "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+      "overflow": "clip",
+      "overflowX": "clip",
+      "position": "absolute",
+      "opacity": "1",
+      "transition": "all",
+      "objectFit": "cover",
+      "objectPosition": "50% 50%"
+     },
+     "img": {
+      "src": "image",
+      "alt": "",
+      "natW": 1440,
+      "natH": 775,
+      "rW": 1440,
+      "rH": 774,
+      "objectFit": "cover",
+      "objectPosition": "50% 50%"
+     },
+     "kidCount": 0,
+     "children": []
+    },
+    {
+     "tag": "a",
+     "cls": "absolute bottom-[8%] left-1/2 -translate-x-1/2",
+     "text": "Découvrir",
+     "rect": {
+      "w": 66,
+      "h": 20,
+      "x": 687,
+      "y": 692
+     },
+     "styles": {
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"DM Sans\", \"DM Sans Fallback\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "0.35px",
+      "textAlign": "start",
+      "textTransform": "none",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "display": "block",
+      "flexDirection": "row",
+      "borderTop": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderBottom": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderLeft": "0px solid lab(90.952 0 -0.0000119209)",
+      "borderRight": "0px solid lab(90.952 0 -0.0000119209)",
+      "position": "absolute",
+      "top": "692.094px",
+      "left": "720px",
+      "opacity": "1",
+      "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "objectFit": "fill",
+      "objectPosition": "50% 50%"
+     },
+     "kidCount": 0,
+     "children": []
+    }
+   ]
+  }
+ ]
+}
