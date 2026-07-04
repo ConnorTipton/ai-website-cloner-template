@@ -58,15 +58,15 @@ export function CommunityGallery() {
             NV Community
           </p>
           <p className="mt-1 text-[15px] leading-[22px] text-[#75726f]">
-            Nos meubles chez vous ! Inspirez-vous et partagez vos photos sur les
-            réseaux avec le #nvgallery et en taguant @nv.gallery
+            Our furniture in your home! Get inspired and share your photos on
+            social media with #nvgallery and by tagging @nv.gallery
           </p>
         </div>
 
         <div className="hidden shrink-0 items-center gap-2 sm:flex">
           <button
             type="button"
-            aria-label="Précédent"
+            aria-label="Previous"
             onClick={() => scroll(-1)}
             className="flex h-9 w-9 items-center justify-center rounded-full border border-black/15 text-black transition-opacity hover:opacity-70"
           >
@@ -74,7 +74,7 @@ export function CommunityGallery() {
           </button>
           <button
             type="button"
-            aria-label="Suivant"
+            aria-label="Next"
             onClick={() => scroll(1)}
             className="flex h-9 w-9 items-center justify-center rounded-full border border-black/15 text-black transition-opacity hover:opacity-70"
           >

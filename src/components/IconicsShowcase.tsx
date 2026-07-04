@@ -8,70 +8,70 @@ import type { DiptychCard, IconicProduct } from "@/types";
 import { ArrowLeftIcon, ArrowRightIcon } from "@/components/icons";
 
 const editorial: DiptychCard = {
-  title: "Les iconiques",
+  title: "The Icons",
   image: "/images/Categories_Les_Iconiques_-_06.2026_-_Shapes_Speak.jpg",
   href: "/collections/les-iconiques",
-  cta: "Découvrir",
+  cta: "Discover",
 };
 
 const products: IconicProduct[] = [
   {
     name: "Blake",
-    description: "Canapé 3 places, Beige Tiramisu Bouclé, L222,5",
+    description: "3-seater sofa, Tiramisu Beige Bouclé, L222.5",
     image: "/images/PICTURES1_6eef2af3-16d1-4352-8bde-0f106771867f.jpg",
     swatches: ["#cbb89c", "#e9e7e2", "#3f5d45"],
   },
   {
     name: "Temba",
-    description: "Table basse, Bois de Frêne Teinte Noyer, L120",
+    description: "Coffee table, Ash wood, Walnut stain, L120",
     image: "/images/Q5_2.jpg",
     swatches: ["#6b4a2f", "#262220"],
   },
   {
     name: "Arty",
-    description: "Fauteuil, Tweed jaune miami & métal noir",
+    description: "Armchair, Miami yellow tweed & black metal",
     image: "/images/2_e36475d1-493f-4f8d-b4c1-016930e40e19.jpg",
     swatches: ["#d8b24a", "#2b2b2b"],
   },
   {
     name: "Maddalena",
-    description: "Canapé de jardin 3 places, Vert prairie & métal beige, L216",
+    description: "3-seater garden sofa, Meadow green & beige metal, L216",
     image: "/images/PICTURES1_8b3a6baa-fd2b-4e51-a995-f6e006362759.jpg",
     swatches: ["#5d6b4a", "#cfc6b3"],
   },
   {
     name: "Waffle",
-    description: "Fauteuil modulable accoudoir interchangeable, Camel crêpé",
+    description: "Modular armchair with interchangeable armrest, Camel crepe",
     image: "/images/PICTURES2_c40eb5bd-89c9-4486-8422-b444ee5c6f64.jpg",
     swatches: ["#b07d4f", "#e3d9c6"],
   },
   {
     name: "Powers",
-    description: "Lampadaire, Chromé, finition miroir, H152",
+    description: "Floor lamp, Chrome, mirror finish, H152",
     image: "/images/WHITE2_8fdf5e1f-5853-4765-a978-7b9017d908e0.jpg",
     swatches: ["#c8c8cc"],
   },
   {
     name: "Amberta",
-    description: "Chaise, Marron intense & métal chromé",
+    description: "Chair, Deep brown & chrome metal",
     image: "/images/PICTURES1_bd243926-95d5-47e4-bce1-8dc011de334f.jpg",
     swatches: ["#5a3b2c", "#c8c8cc"],
   },
   {
     name: "Stripes",
-    description: "Bureau, Bois noyer, L160",
+    description: "Desk, Walnut wood, L160",
     image: "/images/3_0883a205-b227-43d0-8e4c-8dd480ee6709.jpg",
     swatches: ["#6b4a2f"],
   },
   {
     name: "Valeria",
-    description: "Chaise de bureau, Tweed moucheté marron & métal doré",
+    description: "Office chair, Speckled brown tweed & gold metal",
     image: "/images/thumbnail_a2240f0b-1c6a-4834-8afe-b31a784cefc4.jpg",
     swatches: ["#6e5642", "#c9a96a"],
   },
   {
     name: "Lithos",
-    description: "Ensemble 2 tables gigognes, Blanc effet ciment",
+    description: "Set of 2 nesting tables, Cement-effect white",
     image: "/images/PICTURES2_1f0d6959-a4a9-4570-9c71-0bf85eb4f9be.jpg",
     swatches: ["#e8e6e1"],
   },
@@ -123,7 +123,7 @@ export function IconicsShowcase() {
         <div className="relative flex h-full w-full flex-col bg-nv-panel md:h-[527px] md:max-w-[422px]">
           <div className="px-6 pt-6">
             <p className="text-[11px] uppercase tracking-[0.18em] text-black/50">
-              Les iconiques
+              The Icons
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export function IconicsShowcase() {
                 <button
                   type="button"
                   onClick={goPrev}
-                  aria-label="Produit précédent"
+                  aria-label="Previous product"
                   className="flex h-9 w-9 items-center justify-center rounded-lg bg-black/[0.06] text-black transition-colors hover:bg-black/10"
                 >
                   <ArrowLeftIcon className="h-4 w-4" />
@@ -185,7 +185,7 @@ export function IconicsShowcase() {
                 <button
                   type="button"
                   onClick={goNext}
-                  aria-label="Produit suivant"
+                  aria-label="Next product"
                   className="flex h-9 w-9 items-center justify-center rounded-lg bg-black/[0.06] text-black transition-colors hover:bg-black/10"
                 >
                   <ArrowRightIcon className="h-4 w-4" />

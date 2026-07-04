@@ -13,16 +13,16 @@ import {
 } from "@/components/icons";
 
 const LEFT_LINKS = [
-  { label: "Soldes", href: "/collections/soldes" },
+  { label: "Sale", href: "/collections/soldes" },
   { label: "New", href: "/collections/new" },
   { label: "Collections", href: "/collections" },
   { label: "Inspiration", href: "/pages/inspiration" },
 ];
 
 const RIGHT_LINKS = [
-  { label: "La Marque", href: "/pages/la-marque" },
-  { label: "Nos adresses", href: "/pages/nos-adresses" },
-  { label: "Espace pro", href: "/pages/espace-pro" },
+  { label: "The Brand", href: "/pages/la-marque" },
+  { label: "Our Stores", href: "/pages/nos-adresses" },
+  { label: "For Professionals", href: "/pages/espace-pro" },
 ];
 
 export function SiteHeader() {
@@ -38,10 +38,10 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-colors duration-300",
+        "fixed inset-x-0 top-0 z-50 transition-colors duration-[280ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
         scrolled
           ? "border-b border-black/10 bg-white text-black"
-          : "bg-transparent text-white",
+          : "border-b border-white/20 bg-transparent text-white",
       )}
     >
       {/* Announcement bar */}
@@ -55,7 +55,7 @@ export function SiteHeader() {
           href="/collections/soldes"
           className="text-[11px] font-medium transition-opacity hover:opacity-70 lg:text-[12px]"
         >
-          SOLDES - Jusqu&apos;à -60% - Jusqu&apos;au 21/07
+          SALE - Up to -60% - Until 21/07
         </Link>
       </div>
 
@@ -66,7 +66,7 @@ export function SiteHeader() {
           <button
             type="button"
             aria-label="Menu"
-            className="flex items-center gap-2 transition hover:opacity-60"
+            className="flex items-center gap-2 transition-opacity hover:opacity-60"
           >
             <MenuIcon className="h-5 w-5" />
             <span className="text-[15px] font-medium">Shop</span>
@@ -76,7 +76,7 @@ export function SiteHeader() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="text-[15px] font-medium transition hover:opacity-60"
+                className="text-[15px] font-medium transition-opacity hover:opacity-60"
               >
                 {link.label}
               </Link>
@@ -87,8 +87,8 @@ export function SiteHeader() {
         {/* Center logo — flush-left on mobile, centered on desktop */}
         <Link
           href="/"
-          aria-label="NV Gallery — Accueil"
-          className="transition hover:opacity-80 lg:absolute lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2"
+          aria-label="NV Gallery — Home"
+          className="transition-opacity hover:opacity-80 lg:absolute lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2"
         >
           <LogoWordmark className="h-[14px] w-auto lg:h-[18px]" />
         </Link>
@@ -100,7 +100,7 @@ export function SiteHeader() {
               <Link
                 key={link.label}
                 href={link.href}
-                className="text-[15px] font-medium transition hover:opacity-60"
+                className="text-[15px] font-medium transition-opacity hover:opacity-60"
               >
                 {link.label}
               </Link>
@@ -109,29 +109,29 @@ export function SiteHeader() {
           <div className="flex items-center gap-5">
             <button
               type="button"
-              aria-label="Recherche"
-              className="transition hover:opacity-60"
+              aria-label="Search"
+              className="transition-opacity hover:opacity-60"
             >
               <SearchIcon className="h-5 w-5" />
             </button>
             <button
               type="button"
-              aria-label="Liste de souhaits"
-              className="hidden transition hover:opacity-60 lg:block"
+              aria-label="Wishlist"
+              className="hidden transition-opacity hover:opacity-60 lg:block"
             >
               <WishlistIcon className="h-5 w-5" />
             </button>
             <button
               type="button"
-              aria-label="Compte"
-              className="transition hover:opacity-60"
+              aria-label="Account"
+              className="transition-opacity hover:opacity-60"
             >
               <AccountIcon className="h-5 w-5" />
             </button>
             <button
               type="button"
-              aria-label="Panier"
-              className="transition hover:opacity-60"
+              aria-label="Cart"
+              className="transition-opacity hover:opacity-60"
             >
               <CartIcon className="h-5 w-5" />
             </button>
@@ -139,7 +139,7 @@ export function SiteHeader() {
             <button
               type="button"
               aria-label="Menu"
-              className="transition hover:opacity-60 lg:hidden"
+              className="transition-opacity hover:opacity-60 lg:hidden"
             >
               <MenuIcon className="h-5 w-5" />
             </button>

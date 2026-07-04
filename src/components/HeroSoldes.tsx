@@ -6,7 +6,7 @@ export function HeroSoldes() {
   return (
     <section className="relative w-full">
       {/* Mobile: portrait composition box (~392/620); desktop: landscape hero */}
-      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[min(86vh,56.25vw)]">
+      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[100dvh]">
         {/* Mobile portrait image (carries the SOLDES headline + -60%) */}
         <Image
           src="/images/FR_-_Slider_Mobile_Soldes_V2.jpg"

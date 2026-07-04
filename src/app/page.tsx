@@ -6,7 +6,6 @@ import { BrandStatement } from "@/components/BrandStatement";
 import { DiptychEditorial } from "@/components/DiptychEditorial";
 import { IconicsShowcase } from "@/components/IconicsShowcase";
 import { ServiceColumns } from "@/components/ServiceColumns";
-import { CommunityGallery } from "@/components/CommunityGallery";
 import { SiteFooter } from "@/components/SiteFooter";
 
 export default function Home() {
@@ -20,8 +19,10 @@ export default function Home() {
         <BrandStatement />
         <DiptychEditorial />
         <IconicsShowcase />
+        <div className="mt-8 md:mt-[72px]">
+          <div className="h-px w-full bg-nv-line" />
+        </div>
         <ServiceColumns />
-        <CommunityGallery />
       </main>
       <SiteFooter />
     </>

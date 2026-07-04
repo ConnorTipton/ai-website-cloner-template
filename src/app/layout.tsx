@@ -24,9 +24,9 @@ const atacamaContrast = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "NV Gallery | Mobilier design & décoration contemporaine",
+  title: "NV Gallery | Contemporary design furniture & decor",
   description:
-    "Meubles & accessoires de maison design et tendance - qualité à prix accessible ! Apportez du style, de la modernité et de l'élégance à votre maison.",
+    "Design and on-trend home furniture & accessories — quality at an accessible price! Bring style, modernity and elegance to your home.",
   icons: {
     icon: "/seo/icon.png",
     apple: "/seo/icon.png",
@@ -34,10 +34,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "NV Gallery",
-    locale: "fr_FR",
-    title: "NV Gallery | Mobilier design & décoration contemporaine",
+    locale: "en_US",
+    title: "NV Gallery | Contemporary design furniture & decor",
     description:
-      "Meubles & accessoires de maison design et tendance - qualité à prix accessible !",
+      "Design and on-trend home furniture & accessories — quality at an accessible price!",
   },
 };
 
@@ -48,7 +48,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="fr"
+      lang="en"
       className={`${dmSans.variable} ${atacama.variable} ${atacamaContrast.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">

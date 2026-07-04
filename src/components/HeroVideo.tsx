@@ -4,7 +4,7 @@ export function HeroVideo() {
   return (
     <section className="relative w-full overflow-hidden">
       {/* Mobile: portrait box (~392/620) to match the original; desktop: full-height */}
-      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[min(86vh,775px)]">
+      <div className="relative w-full aspect-[392/620] md:aspect-auto md:h-[100dvh]">
         <video
           autoPlay
           loop

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 
 /**
- * "Découvrir" CTA — the original NV Gallery uses a frosted translucent pill
+ * "Discover" CTA — the original NV Gallery uses a frosted translucent pill
  * (button--frost-black): bg rgba(0,0,0,0.2), 6px radius, 9/12px padding,
  * 15px/500 white label, no underline. Shared across the hero + editorial sections.
  *
@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
  */
 export function DiscoverButton({
   href = "#",
-  label = "Découvrir",
+  label = "Discover",
   variant = "frost",
   className,
 }: {

@@ -13,15 +13,15 @@ export function BrandStatement() {
             "md:text-[40px] md:leading-[52px] md:tracking-[-0.4px]",
           )}
         >
-          NV GALLERY crée des pièces uniques, inspirées de la mode et de
-          l’architecture, où lignes, matières et détails s’unissent pour
-          exprimer toute leur personnalité.
+          NV GALLERY creates unique pieces, inspired by fashion and
+          architecture, where lines, materials and details come together to
+          express their full personality.
         </p>
         <Link
           href="/pages/la-marque"
           className="mt-6 inline-block text-[15px] font-medium leading-[22px] text-[#7c7c7c] underline decoration-[#d9d9d9] underline-offset-4 transition-opacity hover:opacity-70"
         >
-          Découvrir la Marque
+          Discover the Brand
         </Link>
       </div>
     </section>

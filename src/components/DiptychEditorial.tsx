@@ -5,16 +5,16 @@ import type { DiptychCard } from "@/types";
 
 const cards: DiptychCard[] = [
   {
-    title: "Le jardin",
+    title: "The Garden",
     image: "/images/Categories_Le_Jardin_-_04.2026_-_Solar.jpg",
     href: "/collections/jardin",
-    cta: "Découvrir",
+    cta: "Discover",
   },
   {
-    title: "Offres combos",
+    title: "Combo Offers",
     image: "/images/Categories_Offres_Combos_-_06.2026_-_Shapes_Speak.jpg",
     href: "/collections/offres-combos",
-    cta: "Découvrir",
+    cta: "Discover",
   },
 ];
 
