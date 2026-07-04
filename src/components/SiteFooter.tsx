@@ -13,12 +13,11 @@ import {
   Value1Icon,
   Value2Icon,
   Value3Icon,
-  GlobeIcon,
   ChevronDownIcon,
   VisaIcon,
   MastercardIcon,
   AmexIcon,
-  AlmaIcon,
+  PaypalIcon,
   ApplePayIcon,
 } from "@/components/icons";
 import { cn } from "@/lib/utils";
@@ -29,23 +28,23 @@ type IconComponent = (props: React.SVGProps<SVGSVGElement>) => React.JSX.Element
 const VALUES: { Icon: IconComponent; title: string; subtitle: string }[] = [
   {
     Icon: Value0Icon,
-    title: "Livraison rapide",
-    subtitle: "En 5 à 8 jours ouvrables*",
+    title: "Fast delivery",
+    subtitle: "In 5 to 8 business days*",
   },
   {
     Icon: Value1Icon,
-    title: "Service client",
-    subtitle: "Vous contacter facilement",
+    title: "Customer service",
+    subtitle: "Contact us easily",
   },
   {
     Icon: Value2Icon,
-    title: "Paiement sécurisé",
-    subtitle: "Vos paiements sont 100% sécurisés",
+    title: "Secure payment",
+    subtitle: "3 or 4 interest-free installments with Alma",
   },
   {
     Icon: Value3Icon,
-    title: "Retour facile",
-    subtitle: "Vous pouvez changer d'avis",
+    title: "Easy returns",
+    subtitle: "14 days to change your mind",
   },
 ];
 
@@ -53,32 +52,32 @@ const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: "NV Gallery",
     links: [
-      { label: "Notre histoire", href: "/pages/la-marque" },
-      { label: "Engagements", href: "/pages/nos-engagements" },
-      { label: "Nos boutiques", href: "/pages/nos-adresses" },
-      { label: "RDV NV DESIGN", href: "/pages/rdv-nv-design" },
+      { label: "Our story", href: "/pages/la-marque" },
+      { label: "Commitments", href: "/pages/nos-engagements" },
+      { label: "Our shops", href: "/pages/nos-adresses" },
+      { label: "NV DESIGN RDV", href: "/pages/rdv-nv-design" },
       { label: "The Magazine", href: "/blogs/magazine" },
       { label: "NV Stories", href: "/blogs/nv-stories" },
-      { label: "Plan du site", href: "/pages/html-sitemap" },
-      { label: "Accessibilité : audit en cours", href: "#" },
+      { label: "Site map", href: "/pages/html-sitemap" },
+      { label: "Accessibility: audit in progress", href: "#" },
     ],
   },
   {
-    title: "Besoin d'aide ?",
+    title: "Need help?",
     links: [
-      { label: "Aide & Contact", href: "/pages/aide-contact" },
-      { label: "Mon compte", href: "#" },
-      { label: "Suivre ma commande", href: "#" },
-      { label: "Livraison et retour", href: "/pages/aide-contact" },
+      { label: "Help & Contact", href: "/pages/aide-contact" },
+      { label: "My account", href: "#" },
+      { label: "Track my order", href: "#" },
+      { label: "Delivery and returns", href: "/pages/aide-contact" },
       {
-        label: "CGV & informations légales",
+        label: "Terms and conditions of sale",
         href: "/pages/conditions-generales-de-ventes",
       },
       {
-        label: "Politique de confidentialité",
+        label: "Privacy Policy",
         href: "/pages/politique-de-protection-des-donnees-personnelles",
       },
-      { label: "Vos préférences cookies", href: "#" },
+      { label: "Your cookie preferences", href: "#" },
     ],
   },
 ];
@@ -101,7 +100,7 @@ const SOCIALS: { Icon: IconComponent; label: string; href: string }[] = [
   },
   {
     Icon: LinkedinIcon,
-    label: "Linkedin",
+    label: "LinkedIn",
     href: "https://www.linkedin.com/company/nv-gallery/",
   },
 ];
@@ -110,7 +109,7 @@ const PAYMENTS: IconComponent[] = [
   VisaIcon,
   MastercardIcon,
   AmexIcon,
-  AlmaIcon,
+  PaypalIcon,
   ApplePayIcon,
 ];
 
@@ -178,50 +177,54 @@ export function SiteFooter() {
 
       <div className="px-4 md:px-16">
         {/* Main footer grid: wide newsletter + right-aligned link columns */}
-        <div className="grid grid-cols-1 gap-10 pt-8 pb-5 md:grid-cols-[421px_1fr]">
+        <div className="grid grid-cols-1 gap-10 pt-8 pb-5 md:grid-cols-[repeat(24,minmax(0,1fr))] md:gap-x-6 md:gap-y-0">
           {/* Newsletter */}
-          <div className="md:max-w-[421px]">
+          <div className="md:col-span-8">
             <h3 className="text-[15px] font-medium leading-[22px]">Newsletter</h3>
             <p className="mt-3 text-[13px] leading-[1.5] text-black/70">
-              Inscrivez-vous à notre newsletter pour rester informé·e des
-              dernières tendances en matière de design et accéder en
-              avant-première à nos nouveautés et remises.
+              Sign up for our newsletter to stay informed about the latest
+              design trends and get early access to our new products and
+              discounts.
             </p>
             <form className="mt-4">
               <input
                 type="email"
                 name="email"
-                placeholder="Email"
-                className="w-full border border-black/15 bg-transparent px-3 py-3 text-[13px] outline-none placeholder:text-black/50"
+                placeholder="E-mail"
+                className="w-full border border-black/15 bg-transparent px-3 py-3.5 text-[14px] outline-none placeholder:text-black/50"
               />
               <button
                 type="submit"
-                className="mt-2 w-full bg-black px-6 py-3 text-[13px] text-white transition-opacity hover:opacity-90"
+                className="mt-2 w-full border border-transparent bg-black px-6 py-3.5 text-[14px] text-white transition-opacity hover:opacity-90"
               >
-                {"S'abonner"}
+                Subscribe
               </button>
             </form>
             <p className="mt-3 text-[11px] text-black/45">
-              En vous inscrivant, vous acceptez notre politique de
-              confidentialité.
+              By registering, you agree to receive NV GALLERY news by email
+              and our{" "}
+              <Link href="#" className="underline">
+                Privacy Policy
+              </Link>
+              .
             </p>
             {/* Mobile: socials directly under the newsletter */}
             <div className="mt-8 md:hidden">
               <h3 className="mb-4 text-[15px] font-medium leading-[22px]">
-                Suivez-nous
+                Follow us
               </h3>
               <SocialList variant="row" />
             </div>
           </div>
 
           {/* Right group: link columns (accordion on mobile) + socials (desktop) */}
-          <div className="flex flex-col md:flex-row md:justify-end md:gap-6">
+          <div className="flex flex-col md:col-span-12 md:col-start-13 md:grid md:grid-cols-3 md:gap-6">
             {FOOTER_COLUMNS.map((column) => {
               const isOpen = openCol === column.title;
               return (
                 <div
                   key={column.title}
-                  className="border-b border-[#f1e6da] py-4 md:w-[199px] md:border-0 md:py-0"
+                  className="border-b border-[#f1e6da] py-4 md:border-0 md:py-0"
                 >
                   <button
                     type="button"
@@ -259,10 +262,10 @@ export function SiteFooter() {
               );
             })}
 
-            {/* Suivez-nous — desktop column */}
-            <div className="hidden md:block md:w-[199px]">
+            {/* Follow us — desktop column */}
+            <div className="hidden md:block">
               <h3 className="mb-4 text-[15px] font-medium leading-[22px]">
-                Suivez-nous
+                Follow us
               </h3>
               <SocialList variant="column" />
             </div>
@@ -279,7 +282,7 @@ export function SiteFooter() {
         </div>
       </div>
 
-      {/* Bottom bar — row 2: logo + copyright / language switcher */}
+      {/* Bottom bar — row 2: logo + copyright */}
       <div className="border-t border-[#f1e6da] px-4 md:px-16">
         <div className="flex flex-col gap-4 py-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4">
@@ -288,14 +291,6 @@ export function SiteFooter() {
             </Link>
             <p className="text-[10px] text-[#7c7c7c]">2026 © NV Gallery</p>
           </div>
-          <button
-            type="button"
-            className="flex items-center gap-2 text-[15px] text-black transition-opacity hover:opacity-70"
-          >
-            <GlobeIcon className="h-4 w-4" />
-            France / EUR €
-            <ChevronDownIcon className="h-4 w-4" />
-          </button>
         </div>
       </div>
     </footer>

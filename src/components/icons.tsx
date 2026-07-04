@@ -199,8 +199,8 @@ export function VisaIcon(props: React.SVGProps<SVGSVGElement>) {
 export function MastercardIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 32 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" {...props}>
-      <circle cx="13" cy="10" r="7" fill="currentColor" opacity="0.85" />
-      <circle cx="19" cy="10" r="7" fill="currentColor" opacity="0.5" />
+      <circle cx="13" cy="10" r="7" fill="currentColor" opacity="1" />
+      <circle cx="19" cy="10" r="7" fill="currentColor" opacity="0.75" />
     </svg>
   );
 }
@@ -218,6 +218,14 @@ export function AlmaIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 36 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" {...props}>
       <text x="18" y="12" textAnchor="middle" fontFamily="Helvetica, Arial, sans-serif" fontWeight="700" fontSize="13" letterSpacing="-0.3" fill="currentColor">alma</text>
+    </svg>
+  );
+}
+
+export function PaypalIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 44 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" {...props}>
+      <text x="22" y="12" textAnchor="middle" fontFamily="Helvetica, Arial, sans-serif" fontWeight="700" fontStyle="italic" fontSize="12.5" letterSpacing="-0.2" fill="currentColor">PayPal</text>
     </svg>
   );
 }
