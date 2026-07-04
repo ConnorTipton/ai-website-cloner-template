@@ -181,7 +181,7 @@ export function SiteFooter() {
           {/* Newsletter */}
           <div className="md:col-span-8">
             <h3 className="text-[15px] font-medium leading-[22px]">Newsletter</h3>
-            <p className="mt-3 text-[13px] leading-[1.5] text-black/70">
+            <p className="mt-3 text-[14px] leading-[18px] text-black">
               Sign up for our newsletter to stay informed about the latest
               design trends and get early access to our new products and
               discounts.
@@ -191,11 +191,11 @@ export function SiteFooter() {
                 type="email"
                 name="email"
                 placeholder="E-mail"
-                className="w-full border border-black/15 bg-transparent px-3 py-3.5 text-[14px] outline-none placeholder:text-black/50"
+                className="w-full rounded-[6px] border border-[#ebebeb] bg-white px-3 py-3.5 text-[14px] outline-none placeholder:text-black/50"
               />
               <button
                 type="submit"
-                className="mt-2 w-full border border-transparent bg-black px-6 py-3.5 text-[14px] text-white transition-opacity hover:opacity-90"
+                className="mt-2 w-full rounded-[6px] border border-transparent bg-black px-6 py-3.5 text-[14px] text-white transition-opacity hover:opacity-90"
               >
                 Subscribe
               </button>
